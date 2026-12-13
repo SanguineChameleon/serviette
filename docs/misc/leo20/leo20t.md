@@ -55,7 +55,7 @@ The first of many, *many* steps is to find the hidden message on my blog, ``sang
 
 Dig deeper, eh?
 
-Since my blog is hosted on GitHub Pages, it has a publicly available [GitHub repository](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commits/main/), which means you can inspect its commit history. Indeed, not far along, there's a [comment](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commit/b56e24f79345ace8de394a94a77d858c9f2e395e#commitcomment-212208879) encouraging you to *"Keep going"*.
+Since my blog is hosted on GitHub Pages, it has a publicly available [GitHub repository](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commits/main/), which means you can inspect its commit history. Indeed, not far along, there's a [comment](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commit/b56e24f79345ace8de394a94a77d858c9f2e395e#commitcomment-214986145) encouraging you to *"Keep going"*.
 
 There was something fishy going on back in May 2026. [``f169ef6``](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commit/f169ef63ab5a6c0e728bbfcc63ac420a3b544edd) (*"Totally unsuspicious commit"*) modifies the (rather ironic) [404 page](https://sanguinecha.me/404). [``317b91b``](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commit/317b91b2c2974c857d44c7fc5b470d4726cf61da) (*"You didn't see anything"*) reverts those changes and surreptitiously adds a typo, which is then immediately fixed in the next commit, [``05b626d``](https://github.com/SanguineChameleon/sanguinechameleon.github.io/commit/05b626de5b1421f7e2ad68869faae48cd7c1e255).
 
