@@ -123,7 +123,7 @@ Some lovely notes by **Incompleteusern** from **grabminseq**:
 
 I saw some teams really struggle with this one, sorry :sob:
 
-I brushed over the "0th birthday" debacle in the official solution, but since so many of y'all are complaining: [Wikipedia](https://en.wikipedia.org/wiki/Birthday) defines a birthday as *"the anniversary of the birth of a person"*, and as far as I can tell, no one ever celebrates the 0th birthday of anything ever. Cry harder. Or don't. Language is a human construct anyway.
+I brushed over the "0th birthday" debacle in the official solution, but since so many of y'all are complaining: [Wikipedia](https://en.wikipedia.org/wiki/Birthday) defines a birthday as *"the anniversary of the birth of a person"*, and as far as I can tell, no one ever celebrates the 0th anniversary of anything ever. Cry harder. Or don't. Language is a human construct anyway.
 
 ### [J -- Jukebox](leo20j.md) { #j }
 
